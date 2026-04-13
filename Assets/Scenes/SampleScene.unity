@@ -490,6 +490,7 @@ GameObject:
   - component: {fileID: 2069067459}
   - component: {fileID: 2069067458}
   - component: {fileID: 2069067460}
+  - component: {fileID: 2069067461}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -627,6 +628,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _text: {fileID: 2069067458}
   _value: 0
+--- !u!114 &2069067461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069067456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c62b7e1616a751f4890636b4f8f9026c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _counterView: {fileID: 2069067458}
+  _counter: {fileID: 2069067460}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -1,6 +1,7 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class Counter : MonoBehaviour
 {
@@ -9,7 +10,11 @@ public class Counter : MonoBehaviour
 
     private float _delay = 0.5f;
     private bool _isWork = false;
-    private Coroutine _coroutine;
+    private Coroutine _coroutine; 
+
+    public event UnityAction Changed;
+
+    public int Value => _value;
 
     private void Update()
     {
@@ -30,12 +35,16 @@ public class Counter : MonoBehaviour
 
     private IEnumerator CountUp(float delay, int start)
     {
+        var wait = new WaitForSeconds(delay);
+
         while (enabled)
         {
             _value++;
             _text.text = _value.ToString("");
 
-            yield return new WaitForSeconds(delay);
+            yield return wait;
         }
+
+        Changed?.Invoke();
     }
 }
