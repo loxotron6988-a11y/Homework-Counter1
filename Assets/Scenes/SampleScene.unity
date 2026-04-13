@@ -491,6 +491,7 @@ GameObject:
   - component: {fileID: 2069067458}
   - component: {fileID: 2069067460}
   - component: {fileID: 2069067461}
+  - component: {fileID: 2069067462}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -626,8 +627,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad79ba3c5b37dcc4faf397701cfba32c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _text: {fileID: 2069067458}
   _value: 0
+  _inputReader: {fileID: 2069067462}
 --- !u!114 &2069067461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -642,6 +643,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _counterView: {fileID: 2069067458}
   _counter: {fileID: 2069067460}
+--- !u!114 &2069067462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069067456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da28caf4192973e41a7db0047fe56827, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _mouseButtonIndex: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
